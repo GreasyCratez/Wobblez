@@ -1,0 +1,28 @@
+{
+  "name": "Wobblez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Wblz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Wobblez",
+  "knobs": [
+    { "parameter": 4, "label": "Depth" },
+    { "parameter": 3, "label": "Rate" },
+    { "parameter": 2, "label": "Tone" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 5, "label": "Sway" },
+    { "parameter": 6, "label": "S B H" },
+    { "parameter": 14, "label": "Steps" }
+  ],
+  "file32": "VST/wobblez-arm32.so",
+  "file64": "VST/wobblez-arm64.so",
+  "description": "Standard and harmonic tremolo in the style of the Gravitas pedal: DRIVE, VOLUME, TONE, RATE, DEPTH, SWAY, the two half-wave shape toggles, the S / B / H mode, tap tempo with divisions, ramping / bounce on any knob, all 16 dip switches and two preset slots. Plus our own auto-pan and a tempo-synced 16-step gate, MPC tempo sync and a BENT page of circuit bends. Knobs sit on the pedal's MIDI values.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "wobblez",
+  "kind": "effect",
+  "style": "modulation",
+  "family": "Mod",
+  "tags": ["tremolo", "stereo", "gate", "tempo-sync", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "tremolo", "stereo"],
+  "vst3": "Fx|Modulation"
+}
