@@ -12,7 +12,9 @@ circuit bends. Every knob value is the 0 to 127 value of the original pedal's kn
 
 Not affiliated with or endorsed by the makers of the original hardware.
 
-**Status: 0.1.0, released 2026-12-09.** Tested on the MPC Key 61 (MPC OS 3.10.1.12); the released zips carry the
+**Status:** 0.1.1 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged), released on GitHub 2026-12-10; not installed on an MPC, not seen there yet.
+
+**Earlier status: 0.1.0, released 2026-12-09.** Tested on the MPC Key 61 (MPC OS 3.10.1.12); the released zips carry the
 same bytes as the copy on the Key 61. Not tried on an MPC Sample or a 64-bit MPC yet.
 
 ## Requirements
@@ -117,5 +119,7 @@ MIT, see [LICENSE](LICENSE). All DSP is original. The skin uses Barlow Semi Cond
 
 ## Changes
 
+* **0.1.1** (2026-12-10): The status LED now glows when the pedal is on and stays dark when it is off, so the
+  footswitch's state reads at a glance on the MPC screen. Skin only: sound, parameters and Q-Links unchanged.
 * **0.1.0** (2026-12-09): First release: pedal face, harmonic / standard / both, auto-pan, stepped gate with MPC tempo
   lock, 16 dip switches, preset slots, tap, ramping, expression, BENT page, 23 programs.
