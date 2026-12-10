@@ -12,7 +12,7 @@ circuit bends. Every knob value is the 0 to 127 value of the original pedal's kn
 
 Not affiliated with or endorsed by the makers of the original hardware.
 
-**Status:** 0.1.1 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged), released on GitHub 2026-12-10; not installed on an MPC, not seen there yet.
+**Status:** 0.1.1 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged), released on GitHub 2026-12-10; tested on the MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-10.
 
 **Earlier status: 0.1.0, released 2026-12-09.** Tested on the MPC Key 61 (MPC OS 3.10.1.12); the released zips carry the
 same bytes as the copy on the Key 61. Not tried on an MPC Sample or a 64-bit MPC yet.
