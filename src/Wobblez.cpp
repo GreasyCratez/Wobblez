@@ -9,7 +9,7 @@
 // "whammy" control of the wave), tap tempo with its divisions, MPC tempo sync, and the two preset slots of the preset
 // toggle.
 //
-// Threads: built the MoodRing 0.1.3 / Vinylz way. Wobblez never calls the host, never writes its own parameters and
+// Threads: built the MoodRing 0.1.3 / Vinylz way. Wobblez never calls the host (the one exception: after a preset pick, see gc_preset_report.h), never writes its own parameters and
 // starts no threads:
 //   * LEDs are drawn by the skin straight from the footswitch and preset parameters.
 //   * TAP and SAVE L/R act on any change of their parameter (each touch flips it), so nothing has to reset them.
@@ -22,6 +22,7 @@
 // knob values are the pedal's CC values; docs/CC-MAP.md shows how to drive the real pedal from an MPC MIDI track.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "wobble_engine.h"
 #include "wobble_params.h"
 
@@ -330,7 +331,7 @@ private:
         i.name = "Wobblez";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('W', 'b', 'l', 'z');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 1020;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -519,4 +520,4 @@ private:
     std::atomic<int> stage_{ kStageIdle };
 };
 
-MPC_PLUGIN_ENTRY(Wobblez)
+GC_PLUGIN_ENTRY(Wobblez)
