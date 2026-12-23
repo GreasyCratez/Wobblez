@@ -114,6 +114,17 @@ minimum for text read while playing).
   * BENT: the family's shared board, two rows of four, `"RowTopDown"`.
 * No Q-Link frame crosses baked lettering (checked in the framed previews).
 
+## 3D face (0.2.0, 2026-12-22)
+
+Skin only; `skins/Q-Links.json` is byte-identical to 0.1.3's. PEDAL and MORE are now one baked page (`bg_pedal.png`; the old
+second background only dimmed one of the words Move / Hidden): `tools/face3d.py` holds the artwork and the flat positions,
+`tools/stomp3d/` is the family kit (its README has the loop), `tools/chassis/` the checked-in results. Re-bake with
+`python tools/stomp3d/bake.py` (Blender 5.1); `build_all.py` never needs Blender. The current choice under each toggle
+(1 2 4, the wave icons, FREE / MPC) lights up as a pill and can be touched; (3 6 8) and (S B H) are printed in the same three
+columns, because the MODE and tap dips decide which row counts. Each knob pointer ends inside the cap. The baked LEDs glow by themselves, so `build_all.py` no longer runs `led_glow.py`.
+The S / B / H keys are real keys, the STEPS lamps sit behind baked glass. Kit additions (this copy): knob styles take `lip`
+(a bright ring round the cap; the pointer then stays on the cap) and `spin` (lathe-turned sheen), keys take `pure`, `skin.preview` knows one-key-per-choice sets.
+
 ## CPU
 
 About 0.3 % of one desktop core per stereo instance (host simulator and DSP test; mode B, pan and two bends).
